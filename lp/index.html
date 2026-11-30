@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Studio Lobato | Massoterapia em Lourdes, Belo Horizonte</title>
-<meta name="description" content="Massagem relaxante, terapêutica, drenagem linfática, ventosaterapia, pedras quentes e Abhyanga ayurvédica com Gabi Lobato, no bairro Lourdes em BH.">
+<title>Studio Lobato | Massoterapia em Santa Tereza, Belo Horizonte</title>
+<meta name="description" content="Massagem relaxante, terapêutica, drenagem linfática, ventosaterapia, pedras quentes e Abhyanga ayurvédica com Gabi Lobato, no bairro Santa Tereza em BH.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --espresso:#241812;
-  --cacau:#3D2A20;
-  --bronze:#B08A5B;
-  --ouro:#CDAE7E;
-  --areia:#E8DCCB;
-  --creme:#F7F2EA;
-  --salvia:#8E9B84;
-  --terracota:#B5653F;
-  --texto:#3A2E27;
-  --suave:#7A6A5E;
+  --espresso:#1F3328;
+  --cacau:#4A3022;
+  --bronze:#96663F;
+  --ouro:#D2B48C;
+  --areia:#E6D8C0;
+  --creme:#F5EFE3;
+  --salvia:#6F8466;
+  --terracota:#7A4A2B;
+  --texto:#2F3129;
+  --suave:#655E50;
   --serif:'Cormorant Garamond',Georgia,serif;
   --sans:'Jost',system-ui,sans-serif;
 }
@@ -40,7 +40,7 @@ section{padding:110px 0}
 
 /* botões */
 .btn{display:inline-flex;align-items:center;gap:.7rem;padding:1.05rem 2rem;border-radius:999px;font-family:var(--sans);font-weight:500;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;transition:.3s ease;cursor:pointer;border:1px solid transparent}
-.btn-primary{background:var(--bronze);color:#fff;box-shadow:0 12px 30px -12px rgba(176,138,91,.8)}
+.btn-primary{background:var(--bronze);color:#fff;box-shadow:0 12px 30px -12px rgba(150,102,63,.8)}
 .btn-primary:hover{background:var(--cacau);transform:translateY(-2px)}
 .btn-ghost{border-color:currentColor;color:var(--espresso)}
 .btn-ghost:hover{background:var(--espresso);color:var(--creme)}
@@ -48,7 +48,7 @@ section{padding:110px 0}
 
 /* nav */
 nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.35s;padding:22px 0}
-nav.solid{background:rgba(247,242,234,.94);backdrop-filter:blur(10px);padding:12px 0;box-shadow:0 1px 0 rgba(36,24,18,.08)}
+nav.solid{background:rgba(245,239,227,.94);backdrop-filter:blur(10px);padding:12px 0;box-shadow:0 1px 0 rgba(31,51,40,.08)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:.7rem}
 .logo svg{width:38px;height:38px;color:var(--bronze)}
@@ -60,16 +60,16 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 
 /* hero */
 .hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;background:
-  radial-gradient(ellipse at 85% 20%,rgba(205,174,126,.28),transparent 55%),
-  radial-gradient(ellipse at 0% 100%,rgba(142,155,132,.22),transparent 50%),var(--creme);position:relative;overflow:hidden}
+  radial-gradient(ellipse at 85% 20%,rgba(210,180,140,.28),transparent 55%),
+  radial-gradient(ellipse at 0% 100%,rgba(111,132,102,.22),transparent 50%),var(--creme);position:relative;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
 .hero h1{font-size:clamp(2.8rem,6vw,4.9rem);margin:1.2rem 0 1.5rem;letter-spacing:-.01em}
 .hero p.lead{font-size:1.2rem;margin-bottom:2.4rem}
 .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
 .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.6rem}
-.chip{font-size:.8rem;padding:.45rem 1rem;border:1px solid rgba(176,138,91,.45);border-radius:999px;color:var(--cacau);background:rgba(255,255,255,.5)}
+.chip{font-size:.8rem;padding:.45rem 1rem;border:1px solid rgba(150,102,63,.45);border-radius:999px;color:var(--cacau);background:rgba(255,255,255,.5)}
 .hero-img{position:relative;justify-self:end;width:min(440px,100%)}
-.arch{border-radius:240px 240px 18px 18px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(36,24,18,.45)}
+.arch{border-radius:240px 240px 18px 18px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(31,51,40,.45)}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .hero-img::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--bronze);border-radius:240px 240px 18px 18px;z-index:-1}
 .float-card{position:absolute;left:-60px;bottom:48px;background:var(--espresso);color:var(--creme);padding:1.1rem 1.4rem;border-radius:14px;box-shadow:0 20px 40px -15px rgba(0,0,0,.5);max-width:240px}
@@ -86,7 +86,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .pain{background:var(--creme)}
 .pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
 .pain-list{list-style:none;display:grid;gap:1rem;margin:1.8rem 0}
-.pain-list li{display:flex;gap:1rem;align-items:flex-start;padding:1.1rem 1.3rem;background:#fff;border-radius:14px;border:1px solid rgba(176,138,91,.18)}
+.pain-list li{display:flex;gap:1rem;align-items:flex-start;padding:1.1rem 1.3rem;background:#fff;border-radius:14px;border:1px solid rgba(150,102,63,.18)}
 .pain-list li::before{content:"";flex:none;width:9px;height:9px;margin-top:.6rem;border-radius:50%;background:var(--terracota)}
 .pain-quote{font-family:var(--serif);font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.25;color:var(--espresso);font-style:italic;border-left:2px solid var(--bronze);padding-left:1.6rem}
 .pain-quote small{display:block;font-family:var(--sans);font-style:normal;font-size:.85rem;color:var(--suave);margin-top:1rem;letter-spacing:.05em}
@@ -96,21 +96,32 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 /* serviços */
 .services{background:var(--espresso);color:var(--areia);position:relative}
 .services h2{color:var(--creme)}
-.services .lead{color:#BFAF9E}
+.services .lead{color:#C2C6B4}
 .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:3.5rem}
-.svc{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(205,174,126,.2);border-radius:18px;padding:2rem 1.6rem;transition:.35s}
-.svc:hover{transform:translateY(-6px);border-color:var(--bronze);background:rgba(176,138,91,.1)}
+.svc{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(210,180,140,.2);border-radius:18px;padding:2rem 1.6rem;transition:.35s}
+.svc:hover{transform:translateY(-6px);border-color:var(--bronze);background:rgba(150,102,63,.1)}
 .svc .ico{width:44px;height:44px;color:var(--ouro);margin-bottom:1.2rem}
 .svc h3{color:var(--creme);font-size:1.55rem;margin-bottom:.6rem}
-.svc p{font-size:.95rem;color:#BFAF9E;line-height:1.6}
+.svc p{font-size:.95rem;color:#C2C6B4;line-height:1.6}
 .svc .tag{display:inline-block;margin-top:1rem;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro)}
 .svc.featured{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;padding:0;overflow:hidden}
 .svc.featured .txt{padding:2rem 1.6rem 2rem 0}
 .svc.featured img{width:100%;height:100%;object-fit:cover;min-height:280px}
-.svc-help{grid-column:span 2;background:linear-gradient(135deg,rgba(176,138,91,.28),rgba(181,101,63,.18));border-color:rgba(205,174,126,.45);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.4rem}
+.svc-help{grid-column:span 2;background:linear-gradient(135deg,rgba(150,102,63,.28),rgba(122,74,43,.18));border-color:rgba(210,180,140,.45);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.4rem}
 .svc-help h3{font-size:1.9rem}
-.svc-help p{margin-bottom:1rem;color:#E8DCCB}
+.svc-help p{margin-bottom:1rem;color:#E6D8C0}
 .svc-help:hover{transform:none}
+
+/* contraste nas áreas verdes */
+.services h2 em,.testi h2 em{color:var(--ouro)}
+.services .eyebrow,.testi .eyebrow,.testi .t-card cite,footer .logo svg,footer .logo small{color:var(--ouro)}
+
+/* localização */
+.local{background:var(--creme)}
+.local-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:center}
+.local address{font-style:normal;font-size:1.15rem;margin-bottom:2rem}
+.local-map{border-radius:18px;overflow:hidden;border:1px solid rgba(150,102,63,.35);box-shadow:0 30px 60px -30px rgba(31,51,40,.45)}
+.local-map iframe{display:block;width:100%;height:420px;border:0}
 
 /* processo */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3.5rem;counter-reset:s}
@@ -125,7 +136,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .about{background:var(--areia)}
 .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;align-items:center}
 .about-imgs{position:relative}
-.about-imgs .main{border-radius:18px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 30px 60px -25px rgba(36,24,18,.5)}
+.about-imgs .main{border-radius:18px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 30px 60px -25px rgba(31,51,40,.5)}
 .about-imgs .main img{width:100%;height:100%;object-fit:cover}
 .about-imgs .mini{position:absolute;right:-40px;bottom:-40px;width:46%;border-radius:14px;overflow:hidden;border:6px solid var(--areia);aspect-ratio:1/1}
 .about-imgs .mini img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
@@ -136,7 +147,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 
 /* diferenciais */
 .diffs{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin-top:3.5rem}
-.diff{text-align:center;padding:2.4rem 1.4rem;border-radius:18px;background:#fff;border:1px solid rgba(176,138,91,.18)}
+.diff{text-align:center;padding:2.4rem 1.4rem;border-radius:18px;background:#fff;border:1px solid rgba(150,102,63,.18)}
 .diff svg{width:46px;height:46px;color:var(--bronze);margin:0 auto 1.1rem}
 .diff h3{font-size:1.45rem;margin-bottom:.5rem}
 .diff p{font-size:.93rem;color:var(--suave)}
@@ -147,14 +158,14 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .g-grid figure{border-radius:16px;overflow:hidden;position:relative}
 .g-grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
 .g-grid figure:hover img{transform:scale(1.06)}
-.g-grid figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(36,24,18,.75);color:var(--creme);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;padding:.4rem .8rem;border-radius:999px;backdrop-filter:blur(4px)}
+.g-grid figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(31,51,40,.75);color:var(--creme);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;padding:.4rem .8rem;border-radius:999px;backdrop-filter:blur(4px)}
 .g1{grid-row:span 2}.g2{grid-column:span 2}.g5{grid-row:span 2}
 
 /* depoimentos */
 .testi{background:var(--espresso);color:var(--areia);overflow:hidden}
 .testi h2{color:var(--creme)}
 .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3.5rem}
-.t-card{background:rgba(255,255,255,.04);border:1px solid rgba(205,174,126,.18);border-radius:18px;padding:2rem;display:flex;flex-direction:column}
+.t-card{background:rgba(255,255,255,.04);border:1px solid rgba(210,180,140,.18);border-radius:18px;padding:2rem;display:flex;flex-direction:column}
 .t-card .stars{color:var(--ouro);letter-spacing:.2em;margin-bottom:1rem}
 .t-card blockquote{font-family:var(--serif);font-size:1.35rem;line-height:1.4;color:var(--creme);flex:1}
 .t-card cite{display:block;font-style:normal;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--bronze);margin-top:1.4rem}
@@ -162,15 +173,15 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between}
 .t-card.big blockquote{font-size:1.65rem}
 
 /* eventos */
-.events{background:linear-gradient(rgba(36,24,18,.62),rgba(36,24,18,.78)),url(img/praia.jpg) center 40%/cover;color:var(--creme);text-align:center;padding:130px 0}
+.events{background:linear-gradient(rgba(31,51,40,.62),rgba(31,51,40,.78)),url(img/praia.jpg) center 40%/cover;color:var(--creme);text-align:center;padding:130px 0}
 .events h2{color:var(--creme)}
-.events .lead{color:#E8DCCB;margin:0 auto 2.2rem}
+.events .lead{color:#E6D8C0;margin:0 auto 2.2rem}
 .events .btn-ghost{color:var(--creme)}
 .events .btn-ghost:hover{background:var(--creme);color:var(--espresso)}
 
 /* faq */
 .faq-list{max-width:820px;margin:3rem auto 0}
-details{border-bottom:1px solid rgba(176,138,91,.3);padding:1.4rem 0}
+details{border-bottom:1px solid rgba(150,102,63,.3);padding:1.4rem 0}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-family:var(--serif);font-size:1.45rem;color:var(--espresso)}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";color:var(--bronze);font-family:var(--sans);font-weight:300;font-size:1.6rem;transition:.3s}
@@ -186,7 +197,7 @@ details p{margin-top:.8rem;color:var(--suave);max-width:720px}
 .scarcity::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--terracota);margin-right:.6rem;animation:pulse 1.6s infinite}
 @keyframes pulse{50%{opacity:.25}}
 
-footer{background:var(--espresso);color:#A8988A;padding:60px 0 40px;font-size:.9rem}
+footer{background:var(--espresso);color:#A9B2A2;padding:60px 0 40px;font-size:.9rem}
 .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem}
 footer .logo b{color:var(--creme)}
 footer h4{font-family:var(--sans);font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--ouro);margin-bottom:1rem;font-weight:500}
@@ -219,6 +230,8 @@ footer li{list-style:none;margin-bottom:.5rem}
   .g2{grid-column:span 2}
   .about-imgs .mini{right:-10px;bottom:-30px}
   .f-grid{grid-template-columns:1fr}
+  .local-grid{grid-template-columns:1fr;gap:2.4rem}
+  .local-map iframe{height:320px}
 }
 @media (max-width:600px){
   body{font-size:16px}
@@ -255,6 +268,7 @@ footer li{list-style:none;margin-bottom:.5rem}
       <a href="#tecnicas">Técnicas</a>
       <a href="#sobre">Sobre</a>
       <a href="#depoimentos">Depoimentos</a>
+      <a href="#local">Onde estamos</a>
       <a class="btn btn-primary wa-link" href="#">Agendar</a>
     </div>
   </div>
@@ -264,7 +278,7 @@ footer li{list-style:none;margin-bottom:.5rem}
 <header class="hero" id="topo">
   <div class="wrap hero-grid">
     <div class="reveal">
-      <span class="eyebrow">Massoterapia · Lourdes, Belo Horizonte</span>
+      <span class="eyebrow">Massoterapia · Santa Tereza, Belo Horizonte</span>
       <h1>Seu corpo pede uma pausa. <em>Aqui ela vira cuidado.</em></h1>
       <p class="lead">Massagens terapêuticas e relaxantes conduzidas por quem entende de corpo, movimento e equilíbrio. Uma hora no Studio Lobato alivia o cansaço de dias acumulados.</p>
       <div class="hero-ctas">
@@ -476,7 +490,7 @@ footer li{list-style:none;margin-bottom:.5rem}
     <div class="center reveal">
       <span class="eyebrow">Depoimentos reais</span>
       <h2>Quem passa pelas mãos da Gabi <em>volta.</em></h2>
-      <p class="lead" style="color:#BFAF9E">Mensagens enviadas por clientes no WhatsApp e no Instagram depois das sessões.</p>
+      <p class="lead" style="color:#C2C6B4">Mensagens enviadas por clientes no WhatsApp e no Instagram depois das sessões.</p>
     </div>
     <div class="t-grid">
       <div class="t-card big reveal">
@@ -528,9 +542,24 @@ footer li{list-style:none;margin-bottom:.5rem}
     <div class="faq-list reveal">
       <details><summary>Qual técnica é a ideal para mim?</summary><p>Depende do que você está sentindo. Para dores e tensões, a terapêutica e a ventosaterapia costumam ser as mais indicadas. Para estresse e sono, relaxante, pedras quentes ou Abhyanga. Para inchaço, drenagem linfática. Chame no WhatsApp que a Gabi indica a melhor opção para você.</p></details>
       <details><summary>Preciso agendar com antecedência?</summary><p>Sim. Os atendimentos são individuais e com hora marcada, por isso os horários costumam esgotar. Quanto antes você agendar, mais fácil encontrar o horário ideal.</p></details>
-      <details><summary>Onde fica o Studio Lobato?</summary><p>No bairro Lourdes, em Belo Horizonte/MG. O endereço completo é enviado no momento do agendamento.</p></details>
+      <details><summary>Onde fica o Studio Lobato?</summary><p>Na Rua Dores do Indaiá, 246, no bairro Santa Tereza, em Belo Horizonte/MG.</p></details>
       <details><summary>A massagem ajuda com ansiedade e insônia?</summary><p>A massoterapia reduz o estresse, relaxa a musculatura e favorece um sono mais profundo. Muitos clientes relatam que dormem melhor já na primeira sessão. Ela é um complemento ao acompanhamento médico ou psicológico, não um substituto.</p></details>
       <details><summary>Vocês atendem em eventos?</summary><p>Sim. A Gabi já atendeu inaugurações de academias, eventos esportivos e dias de bem-estar. Solicite um orçamento pelo WhatsApp.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="local" id="local">
+  <div class="wrap local-grid">
+    <div class="reveal">
+      <span class="eyebrow">Onde estamos</span>
+      <h2>Venha nos <em>visitar.</em></h2>
+      <address>Rua Dores do Indaiá, 246<br>Santa Tereza · Belo Horizonte/MG</address>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rua%20Dores%20do%20Indai%C3%A1%2C%20246%2C%20Santa%20Tereza%2C%20Belo%20Horizonte%20-%20MG" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <div class="local-map reveal">
+      <iframe src="https://maps.google.com/maps?q=Rua%20Dores%20do%20Indai%C3%A1%2C%20246%2C%20Santa%20Tereza%2C%20Belo%20Horizonte%20-%20MG&amp;z=16&amp;hl=pt-BR&amp;output=embed" title="Mapa do Studio Lobato" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -558,7 +587,7 @@ footer li{list-style:none;margin-bottom:.5rem}
         <h4>Contato</h4>
         <ul>
           <li><a class="wa-link" href="#">WhatsApp (31) 98701-1910</a></li>
-          <li>Lourdes · Belo Horizonte/MG</li>
+          <li>Rua Dores do Indaiá, 246<br>Santa Tereza · Belo Horizonte/MG</li>
         </ul>
       </div>
       <div>
